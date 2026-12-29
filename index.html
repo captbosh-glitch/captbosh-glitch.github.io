@@ -138,6 +138,13 @@ section{padding-block:72px 24px}
 .job p{margin:0;font-size:16px;color:var(--ink-2)}
 .job p b{color:var(--ink);font-weight:600}
 .job .links{margin-top:auto;padding-top:16px}
+@media (min-width:901px){
+  .job.lead{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;column-gap:28px}
+  .job.lead .pic{grid-row:1/-1}
+  .job.lead .meta{margin-top:0}
+  .job.lead h3{font-size:34px}
+  .job.lead .links{margin-top:0;align-self:start}
+}
 .shot a{display:block}
 .shot a:hover img{border-color:var(--pencil-ink)}
 .nda{margin-top:36px}
@@ -430,12 +437,19 @@ document.addEventListener('DOMContentLoaded',sync);sync();})();
       </div>
 
       <div class="ent">
-        <article class="job" id="dino">
+        <article class="job lead" id="dino">
           <a class="pic" href="case-dino.html"><img src="img/dino.jpg" alt="Dino Tracker home page: a place search beside a painted Jurassic landscape" loading="lazy"></a>
           <div class="meta mono"><span class="label">Field guide to deep time</span><span>601 paintings</span></div>
           <h3>Dino Tracker</h3>
           <p>Pick any place on Earth and see the prehistoric life found there, from live fossil records. I <b>art-directed 601 paintings</b> in one house style and added six features after launch.</p>
           <div class="links"><a class="btn solid" href="case-dino.html">See the project →</a><a class="btn" href="https://captbosh-glitch.github.io/dino-tracker/" target="_blank" rel="noopener">Open the app ↗</a></div>
+        </article>
+        <article class="job" id="armory">
+          <a class="pic" href="case-armory.html"><img src="img/armory.jpg" alt="Armory Reel home page: Weapons that stole the scene, beside Boromir&rsquo;s sword" loading="lazy"></a>
+          <div class="meta mono"><span class="label">Film prop database</span><span>222 weapons</span></div>
+          <h3>Armory Reel</h3>
+          <p>Movie weapons from lightsabers to the proton pack, linked to the films and characters that made them famous. <b>AI does the digging, I make the call</b>.</p>
+          <div class="links"><a class="btn solid" href="case-armory.html">See the project →</a><a class="btn" href="https://captbosh-glitch.github.io/armoryreel/" target="_blank" rel="noopener">Open the site ↗</a></div>
         </article>
         <article class="job" id="backyard">
           <a class="pic" href="case-backyard.html"><img src="img/backyard.jpg" alt="Backyard &amp; Trail guide near Grand Teton: a map of sightings above cards for grizzly bear and mountain lion" loading="lazy"></a>

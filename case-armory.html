@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Armory Reel · Pat David</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="css/case.css">
+<script>
+(function(){var r=document.documentElement,k='pd-theme';
+try{var t=localStorage.getItem(k);if(t==='light'||t==='dark')r.setAttribute('data-theme',t);}catch(e){}
+function dark(){var t=r.getAttribute('data-theme');return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches;}
+function sync(){var b=document.getElementById('themeBtn');if(b)b.setAttribute('aria-label',dark()?'Switch to light mode':'Switch to dark mode');}
+document.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('#themeBtn'))return;
+  var t=dark()?'light':'dark';r.setAttribute('data-theme',t);try{localStorage.setItem(k,t);}catch(e){}sync();});
+document.addEventListener('DOMContentLoaded',sync);sync();})();
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="mark" href="index.html">Pat David</a><a class="back" href="index.html#armory">← All work</a><button class="theme" id="themeBtn" type="button" aria-label="Switch theme"><svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></div></header>
+<main>
+<div class="top"><div class="wrap head">
+  <div><div class="label">Building with AI · Film prop database · Nov 2026</div><h1>Armory Reel</h1><p>From lightsabers to the Ghostbusters&rsquo; proton pack: the famous movie weapons, the characters who carry them and the real props behind them, all connected.</p><div class="links"><a class="btn" href="https://captbosh-glitch.github.io/armoryreel/" target="_blank" rel="noopener">Open the site ↗</a></div></div>
+  <dl class="spec"><dt>Role</dt><dd>Concept, design direction, picture research, final edit</dd><dt>Built with</dt><dd>Claude Code, for research and engineering</dd><dt>Contents</dt><dd>222 weapons and 234 characters from 45 films, with 25 more films lined up</dd><dt>Status</dt><dd>Live, and growing one film at a time</dd><dt>Rights</dt><dd>Non-commercial fan project. Film images belong to their studios.</dd></dl>
+</div><div class="wrap"><figure class="hero-shot"><img src="img/cases/ar-home.webp" alt="Armory Reel home page: Weapons that stole the scene, with a search box beside Boromir&rsquo;s sword"></figure></div></div>
+<div class="wrap">
+  <nav class="toc" aria-label="Projects in this case"><a href="#connected">01 · Follow the film, find the prop</a><a href="#facts">02 · AI does the digging, I make the call</a><a href="#growing">03 · One film at a time</a></nav>
+  <section class="part" id="connected">
+    <div class="part-head"><div><span class="n">01</span><h2>Follow the film, find the prop</h2></div><p>Something to browse, not a wiki to read</p></div>
+    <div class="story">
+      <div><h3>The problem</h3><p>Movie fans remember the prop, the hero or the film, but rarely all three. Most references are long text pages that are hard to wander through.</p></div>
+      <div><h3>What I did</h3><p>I set out to make the site an experience first. Every weapon, character and film gets a page, and each page leads to the others. Weapon pages share one layout: the prop on white, its key scene, the facts, then stills and clips.</p></div>
+      <div class="result"><h3>What changed</h3><p>You can start with Luke Skywalker, open his lightsaber, land on <i>The Empire Strikes Back</i> and keep going from there.</p></div>
+    </div>
+    <div class="gal"><figure class="s6"><button type="button" aria-label="Enlarge: Luke&rsquo;s Lightsaber page with the prop on white, key facts and a gallery of film stills"><img src="img/cases/ar-saber.webp" alt="Luke&rsquo;s Lightsaber page with the prop on white, key facts and a gallery of film stills" loading="lazy"></button><figcaption>Weapon page</figcaption></figure><figure class="s6"><button type="button" aria-label="Enlarge: The Empire Strikes Back page with its poster and the 11 weapons in the film"><img src="img/cases/ar-film.webp" alt="The Empire Strikes Back page with its poster and the 11 weapons in the film" loading="lazy"></button><figcaption>Film page</figcaption></figure></div>
+  </section>
+  <section class="part" id="facts">
+    <div class="part-head"><div><span class="n">02</span><h2>AI does the digging, I make the call</h2></div><p>Pictures and facts get a second look</p></div>
+    <div class="story">
+      <div><h3>The problem</h3><p>Movie props are easy to get wrong. Sources disagree, props change between sequels, and stills get labeled with the wrong film.</p></div>
+      <div><h3>What I did</h3><p>Claude researches each film from prop auctions, museums and film footage, then gives me a picture list. I find the images and choose what makes the cut. We check each other: I spotted a photo on the Empire page that was really from <i>Return of the Jedi</i>, and Claude flags pictures that don&rsquo;t match the footage.</p></div>
+      <div class="result"><h3>What changed</h3><p>When we can&rsquo;t confirm a prop or find a good picture of it, we leave it off.</p></div>
+    </div>
+    <div class="gal"><figure class="s12"><button type="button" aria-label="Enlarge: Ghost Trap page with who built the prop, its key scene and film stills"><img src="img/cases/ar-trap.webp" alt="Ghost Trap page with who built the prop, its key scene and film stills" loading="lazy"></button><figcaption>The story behind the prop</figcaption></figure></div>
+  </section>
+  <section class="part" id="growing">
+    <div class="part-head"><div><span class="n">03</span><h2>One film at a time</h2></div><p>Published in November, improved most days since</p></div>
+    <div class="story">
+      <div><h3>The problem</h3><p>A database is never finished, and each new film makes it harder to find your way around.</p></div>
+      <div><h3>What I did</h3><p>I add one film at a time and fix what gets in the way as the site grows. I had the weapons sorted A to Z, and I suggested linking sequels so fans can move through a series in order. Pages are built from data, so a change to the layout reaches all of them at once.</p></div>
+      <div class="result"><h3>What changed</h3><p>More than 500 pages that still work like one small site.</p></div>
+    </div>
+    <div class="gal"><figure class="s12"><button type="button" aria-label="Enlarge: Luke Skywalker page with his portrait, actor and the weapons he carries"><img src="img/cases/ar-luke.webp" alt="Luke Skywalker page with his portrait, actor and the weapons he carries" loading="lazy"></button><figcaption>Character page</figcaption></figure></div>
+  </section>
+</div>
+</main>
+<nav class="next" aria-label="Next project"><div class="wrap">
+  <a class="go" href="case-backyard.html"><div class="label">Next</div><h2>Backyard &amp; Trail →</h2></a>
+  <a class="btn" href="index.html#ai">All AI builds</a>
+</div></nav>
+<dialog id="lb" aria-label="Enlarged image"><button type="button" id="lbClose">Close ✕</button><img id="lbImg" alt=""><p id="lbCap"></p></dialog>
+<script>
+var lb=document.getElementById('lb'),li=document.getElementById('lbImg'),lc=document.getElementById('lbCap');
+document.querySelectorAll('.gal button').forEach(function(b){b.addEventListener('click',function(){
+  var i=b.querySelector('img');li.src=i.src;li.alt=i.alt;lc.textContent=i.alt;
+  if(lb.showModal)lb.showModal();else window.open(i.src,'_blank','noopener');});});
+document.getElementById('lbClose').addEventListener('click',function(){lb.close();});
+lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+</script>
+</body>
+</html>
